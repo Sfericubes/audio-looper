@@ -1,15 +1,33 @@
-# tempo-looper-py
+# audio-looper
 
-A Python Tkinter audio looping tool executing recording cycles based on chronological seconds or musical metric data (BPM, Time Signature). Features include pre-recording delays, immediate playback, and WAV file export.
+A Python/Tkinter audio looping tool.
 
-## System Requirements
-Linux environments require PortAudio development headers.
-`sudo apt install portaudio19-dev`
+## Features
 
-## Installation
-`python3 -m venv venv`
-`source venv/bin/activate`
-`pip install -r requirements.txt`
+* **Dual Modes:** Record using fixed-duration (seconds) or tempo-synced intervals (BPM and Time Signature).
+* **Precision Timing:** Configurable pre-recording delays and immediate automated playback.
+* **Export:** Persistent WAV file storage for captured audio loops.
 
-## Execution
-`python3 audio_looper.py`
+### System Requirements
+
+Linux environments require PortAudio development headers to interface with system audio hardware.
+
+```bash
+sudo apt install portaudio19-dev
+```
+
+### Installation
+
+Initialize a virtual environment and install project dependencies.
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+### Execution
+
+```bash
+python3 audio_looper.py
+```
